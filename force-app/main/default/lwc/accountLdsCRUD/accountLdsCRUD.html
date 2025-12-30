@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="LDS Account CRUD">
+
+        <lightning-input label="Account Name" value={accName} 
+            onchange={handleNameChange}></lightning-input>
+
+        <lightning-button label="Create Account" onclick={createAcc} 
+            class="slds-m-top_small" variant="brand"></lightning-button>
+
+        <lightning-button label="Get Account" onclick={getAcc} 
+            class="slds-m-top_small"></lightning-button>
+
+        <lightning-button label="Update Account" onclick={updateAcc} 
+            class="slds-m-top_small" variant="neutral"></lightning-button>
+
+        <lightning-button label="Delete Account" onclick={deleteAcc} 
+            class="slds-m-top_small" variant="destructive"></lightning-button>
+
+        <template if:true={accData}>
+            <p class="slds-m-top_medium">
+                <b>Account Info:</b><br/>
+                Name: {accData.fields.Name.value}<br/>
+                Id: {recordId}
+            </p>
+        </template>
+
+    </lightning-card>
+</template>

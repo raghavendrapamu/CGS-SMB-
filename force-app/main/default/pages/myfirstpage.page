@@ -1,0 +1,7 @@
+<apex:page controller="DemoController">
+    <!-- Begin Default Content REMOVE THIS -->
+    <h1>hello visualpage</h1>
+    <h1>this is my first page</h1>
+    This is your new Page
+    <!-- End Default Content REMOVE THIS -->
+</apex:page>

@@ -1,0 +1,11 @@
+<template>
+ <lightning-card title="Account Data"> 
+ 
+ <template if:true={wiredaccount.data}>
+ <template for:each={wiredaccount.data} for:item='acc'>
+ <p key={acc.Id}>Name : {acc.Name} , Phone :{acc.Phone}</p>
+ </template>
+ </template>
+ <p>Page recordId : {recordId}</p>
+ </lightning-card>
+</template>

@@ -1,0 +1,44 @@
+<template>
+    <lightning-card title="Create Contact (Child)">
+        <div class="slds-m-around_medium">
+
+            <lightning-input 
+                label="First Name"
+                value={firstName}
+                onchange={handleFirstName}>
+            </lightning-input>
+
+            <lightning-input 
+                label="Last Name"
+                value={lastName}
+                onchange={handleLastName}>
+            </lightning-input>
+
+            <lightning-input 
+                type="email"
+                label="Email"
+                value={email}
+                onchange={handleEmail}>
+            </lightning-input>
+
+            <lightning-input 
+                type="phone"
+                label="Phone"
+                value={phone}
+                onchange={handlePhone}>
+            </lightning-input>
+
+            <lightning-button 
+                class="slds-m-top_small"
+                label="Create Contact"
+                variant="brand"
+                onclick={createContact}>
+            </lightning-button>
+
+            <template if:true={successMessage}>
+                <p class="slds-text-color_success slds-m-top_small">{successMessage}</p>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

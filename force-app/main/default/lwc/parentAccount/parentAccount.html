@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Account (Parent)">
+        <div class="slds-m-around_medium">
+
+            <template if:true={account.data}>
+                <p><strong>Name:</strong> {name}</p>
+                <p><strong>Phone:</strong> {phone}</p>
+                <p><strong>Industry:</strong> {industry}</p>
+
+                <!-- Pass Account Id to child -->
+                <c-child-contact-creator account-id={recordId}></c-child-contact-creator>
+            </template>
+
+            <template if:true={account.error}>
+                <p>Error loading Account.</p>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

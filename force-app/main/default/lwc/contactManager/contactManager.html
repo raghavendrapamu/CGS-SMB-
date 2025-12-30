@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Contact Manager" icon-name="standard:contact">
+        <div class="slds-m-around_medium">
+
+            <!-- Load Contacts Button -->
+            <lightning-button 
+                label="Load Contacts" 
+                onclick={loadContacts} 
+                class="slds-m-bottom_small">
+            </lightning-button>
+
+            <!-- Display Data -->
+            <template if:true={contacts}>
+                <lightning-datatable
+                    key-field="Id"
+                    data={contacts}
+                    columns={columns}>
+                </lightning-datatable>
+            </template>
+
+            <!-- Error Message -->
+            <template if:true={error}>
+                <div class="slds-text-color_error">{error}</div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

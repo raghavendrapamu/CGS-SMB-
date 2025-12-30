@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Contact (wire + Datatable)">
+        <div class="slds-m-around_medium">
+            
+            <lightning-datatable
+                key-field="Id"
+                data={contacts}
+                columns={columns}
+                hide-checkbox-column="true">
+            </lightning-datatable>
+
+            <!-- Error block -->
+            <template if:true={error}>
+                <p class="slds-text-color_error">ERROR Loading Contact</p>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

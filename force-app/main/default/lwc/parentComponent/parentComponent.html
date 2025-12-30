@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Parent Component">
+        <div class="slds-m-around_medium">
+
+            <lightning-button 
+                label="Send Data to Child"
+                onclick={sendData}>
+            </lightning-button>
+
+            <p class="slds-m-top_small">
+                Message Sent: {parentMessage}
+            </p>
+
+            <!-- Passing data to child -->
+            <c-child-component message-from-parent={parentMessage}></c-child-component>
+            
+        </div>
+    </lightning-card>
+</template>

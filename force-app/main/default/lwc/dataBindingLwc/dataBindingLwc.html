@@ -1,0 +1,14 @@
+<template>
+ <lightning-card title="Data Binding">
+ <!-- Brand variant: Identifies the primary action in a group of
+buttons -->
+ <lightning-button variant="brand" label="Get Phone Number" title="Phone" onclick={getPhoneFunction} class="slds-m-left_x-small"></lightning-button>
+ <p class="slds-p-horizontal_small">Person Name : {personName}</p>
+ <p class="slds-p-horizontal_small">Constructor : Working Company : {workingCompany}</p>
+ <p class="slds-p-horizontal_small">connectedCallBack : CompanyAddress : {companyAddress}</p>
+ <p class="slds-p-horizontal_small">button Click : Company Phone : {companyPhone}</p>
+ <lightning-button variant="brand" label="Button 1" onclick={getButtonLabel} class="slds-m-left_x-small"></lightning-button>
+ <lightning-button variant="brand" label="Button 2" onclick={getButtonLabel} class="slds-m-left_x-small"></lightning-button>
+ <p class="slds-p-horizontal_small">button label : {clickButtonLabel}</p>
+ </lightning-card>
+</template>

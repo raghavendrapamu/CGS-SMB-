@@ -1,0 +1,32 @@
+<template>
+ <lightning-card title="Create Account">
+ <div class="slds-p-around_medium">
+ <lightning-input label="Account Name" value={accountName} onchange={handleNameChange}>
+ </lightning-input>
+ <lightning-button label="Create Account" onclick={createAccount} class="slds-m-top_small">
+ </lightning-button>
+ </div>
+ </lightning-card>
+ <template if:true={accountId}>
+ <lightning-card title="Account Created" class="slds-m-top_medium">
+ <div class="slds-p-around_medium">
+ <p>Account Id: {accountId}</p>
+ <p>Account FirstName{accountFirstName}</p>
+ <p>Account Name: {accountName}</p>
+ <p>Account Email: {accountEmail}</p>
+ </div>
+ </lightning-card>
+ </template>
+ <!-- show child only when accountId exists AND showChild true -->
+ <template if:true={showChild}>
+ <c-child-create-contact account-id={accountId} oncontactcreated={handleContactCreated}>
+ </c-child-create-contact>
+ </template>
+ <template if:true={contactLastName}>
+ <lightning-card title="Contact Created" class="slds-m-top_medium">
+ <div class="slds-p-around_medium">
+ <p>Contact Last Name: {contactLastName}</p>
+ </div>
+ </lightning-card>
+ </template>
+</template>

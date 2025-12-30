@@ -1,0 +1,22 @@
+<template>
+    <div class="slds-m-around_medium">
+        <lightning-card title="Policy Details" icon-name="standard:account">
+            <div class="slds-p-horizontal_medium slds-p-vertical_small">
+                <lightning-button 
+                    label="Load Policy Details" 
+                    onclick={handleLoadPolicy} class="slds-m-bottom_small">
+                </lightning-button>
+            </div>
+        </lightning-card>
+    </div>
+    <template if:true={showPolicyDetails}>
+        <div class="slds-m-around_medium">
+            <lightning-datatable
+                key-field="Id"
+                data={policyDetails}
+                columns={columns}
+                hide-checkbox-column="true">
+            </lightning-datatable>
+        </div>
+    
+</template>

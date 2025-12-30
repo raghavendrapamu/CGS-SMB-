@@ -1,0 +1,56 @@
+<template>
+    <lightning-card title="Create Account">
+        <div class="slds-p-around_medium">
+
+            <!-- Account Name -->
+            <lightning-input 
+                label="Account Name" 
+                value={accountName}
+                required
+                onchange={handleNameChange}>
+            </lightning-input>
+
+            <!-- Account Email -->
+            <lightning-input 
+                label="Account Email"
+                type="email"
+                required
+                value={accountEmail}
+                onchange={handleEmailChange}>
+            </lightning-input>
+
+            <!-- Account Last Name -->
+            <lightning-input 
+                label="Account Last Name"
+                required
+                value={accountLastName}
+                onchange={handleLastNameChange}>
+            </lightning-input>
+
+            <!-- Account Phone -->
+            <lightning-input 
+                label="Phone"
+                type="phone"
+                value={accountPhone}
+                onchange={handlePhoneChange}>
+            </lightning-input>
+
+            <lightning-button 
+                class="slds-m-top_small"
+                variant="brand"
+                label="Create Account"
+                onclick={createAccount}>
+            </lightning-button>
+
+            <p if:true={accountId} class="slds-m-top_small">
+                Account Created! ID: {accountId}
+            </p>
+        </div>
+    </lightning-card>
+
+    <!-- Show Child Only After Account is Created -->
+    <template if:true={accountId}>
+        <c-child-contact-form account-id={accountId}></c-child-contact-form>
+    </template>
+
+</template>

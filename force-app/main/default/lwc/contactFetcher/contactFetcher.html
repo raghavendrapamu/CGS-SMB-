@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Fetch 20 Contacts">
+        <div class="slds-m-around_medium">
+            <lightning-button 
+                label="Get Contacts" 
+                onclick={handleFetch}>
+            </lightning-button>
+        </div>
+
+        <template if:true={showTable}>
+            <div class="slds-m-around_medium">
+                <lightning-datatable
+                    key-field="Id"
+                    data={contacts}
+                    columns={columns}
+                    hide-checkbox-column="true">
+                </lightning-datatable>
+            </div>
+        </template>
+    </lightning-card>
+</template>

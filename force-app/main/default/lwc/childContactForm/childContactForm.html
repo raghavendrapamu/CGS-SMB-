@@ -1,0 +1,31 @@
+<template>
+    <lightning-card title="Create Contact">
+        <div class="slds-p-around_medium">
+
+            <p>Account ID: {accountId}</p>
+
+            <lightning-input 
+                label="Last Name"
+                required
+                value={lastName}
+                onchange={handleLastNameChange}>
+            </lightning-input>
+
+            <lightning-input 
+                label="Email"
+                type="email"
+                required
+                value={email}
+                onchange={handleEmailChange}>
+            </lightning-input>
+
+            <lightning-button 
+                class="slds-m-top_small"
+                variant="brand"
+                label="Create Contact"
+                onclick={createContact}>
+            </lightning-button>
+
+        </div>
+    </lightning-card>
+</template>

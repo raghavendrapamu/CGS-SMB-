@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Account (LDS) Demo">
+        <div class="slds-p-around_medium">
+            <p><b>Name:</b> {name}</p>
+            <p><b>Phone:</b> {phone}</p>
+            <p><b>Annual Revenue:</b> {annualRevenue}</p>
+
+            <lightning-input type="number" label="New Annual Revenue" onchange={handleRevenueChange}></lightning-input>
+            <lightning-button label="Update" onclick={updateRevenue} class="slds-m-top_small"></lightning-button>
+        </div>
+    </lightning-card>
+</template>
